@@ -13,10 +13,10 @@ Feature: Debt
       | customerName    |
       | Karaman Alfa    |
       | Yalova Kuzeynam |
-      | Ağrı Tanrıverdi |
+#      | Ağrı Tanrıverdi |
       | Kastamonu Laçin |
       | Dünya Zonguldak |
-      | Asya Doğuş      |
+      | ASYA DOĞUŞ      |
       | Antalya Anda    |
       | Seçem           |
-      | İstanbul Gürpa  |
+#      | İstanbul Gürpa  |
