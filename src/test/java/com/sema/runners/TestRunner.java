@@ -40,7 +40,7 @@ public class TestRunner extends AbstractTestNGCucumberTests {
         // 2) Yeniden adlandır ve yeni yolu al
         Path renamedReport = BrowserUtils.renameFile(
                 originalReport.toString(),
-                "dia-prod.html"
+                "debt.html"
         );
 
         // Eğer rename başarısızsa fallback olarak orijinal raporu dene

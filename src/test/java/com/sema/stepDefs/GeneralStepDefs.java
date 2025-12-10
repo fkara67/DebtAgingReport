@@ -514,7 +514,8 @@ public class GeneralStepDefs extends BaseStep {
 
         while (selectedColumns.size() > 2) {
             for (WebElement selectedColumn : selectedColumns) {
-                if (!selectedColumn.getText().contains("Distribütör Adı") || !selectedColumn.getText().contains("Müşteri Kodu")) {
+                if (!selectedColumn.getText().contains("Distribütör Adı") && !selectedColumn.getText().contains("Müşteri Kodu")) {
+                    System.out.println("içeriyor mu: " + selectedColumn.getText().contains("Distribütör Adı"));
                     actions2.dragAndDrop(selectedColumn, targetForDrop).perform();
                 }
 
@@ -522,10 +523,11 @@ public class GeneralStepDefs extends BaseStep {
             selectedColumns = Driver.getDriver().findElements(By.xpath("//div/div[2]/div[2]/div[2]/div[2]/div/div/table/tbody/tr/td/table/tbody/tr/td[1]/div"));
         }
 
+        WebElement targetForAdd2 = Driver.getDriver().findElement(By.xpath("//div[contains(text(),'Müşteri Kodu')]"));
         WebElement sourceDist = Driver.getDriver().findElement(By.xpath("//div[contains(text(),'Distribütör Adı')]"));
         WebElement sourceShortName = Driver.getDriver().findElement(By.xpath("//div[contains(text(),'Müşteri Kısa Adı')]"));
-        actions2.dragAndDrop(sourceDist, targetForAdd).perform();
-        actions2.dragAndDrop(sourceShortName, targetForAdd).perform();
+        actions2.dragAndDrop(sourceDist, targetForAdd2).perform();
+        actions2.dragAndDrop(sourceShortName, targetForAdd2).perform();
 
         Driver.getDriver().findElement(By.xpath("//span[contains(text(),'Update')]")).click();
 
@@ -551,7 +553,7 @@ public class GeneralStepDefs extends BaseStep {
 
         path = BrowserUtils.getNewExcelFilePath(System.getProperty("user.home") + "/Downloads",240);
         System.out.println("Path : " + path);
-        BrowserUtils.renameFile(path,customer + ".xlsx");
+//        BrowserUtils.renameFile(path,customer + ".xlsx");
         BrowserUtils.sendFileToTelegram(path,testChatId);
     }
 }
