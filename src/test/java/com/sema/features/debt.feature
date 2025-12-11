@@ -10,13 +10,15 @@ Feature: Debt
     When The user select columns
     When The user download the report
     Examples:
-      | customerName    |
-      | Karaman Alfa    |
-      | Yalova Kuzeynam |
+      | customerName       |
+#      | Karaman Alfa    |
+#      | Yalova Kuzeynam |
 #      | Ağrı Tanrıverdi |
-      | Kastamonu Laçin |
-      | Dünya Zonguldak |
-      | ASYA DOĞUŞ      |
-      | Antalya Anda    |
-      | Seçem           |
+#      | Kastamonu Laçin |
+#      | Dünya Zonguldak |
+#      | ASYA DOĞUŞ      |
+#      | Antalya Anda    |
+#      | Seçem           |
 #      | İstanbul Gürpa  |
+      | Istanbul Pirim     |
+      | Kırşehir Yükseller |
